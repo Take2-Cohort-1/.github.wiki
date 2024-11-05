@@ -1,0 +1,49 @@
+# Welcome to the Cohort-1 Wiki
+
+This is a wiki for cohort-1, it contains information you may need to help you navigate your time on the Take2 programme.
+
+Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
+
+## Pairing Schedule
+
+| Week 1  |         |
+| ------- | ------- |
+| Dee     | Khaleb  |
+| Sione   | Nav     |
+| Saimone | Sean    |
+| Elvis   | Darren  |
+
+| Week 2  |         |
+| ------- | ------- |
+| Dee     | Sean    |
+| Khaleb  | Elvis   |
+| Sione   | Darren  |
+| Saimone | Nav     |
+
+| Week 3  |         |
+| ------- | ------- |
+| Dee     | Darren  |
+| Khaleb  | Nav     |
+| Sione   | Elvis   |
+| Saimone | Sean    |
+
+| Week 4  |         |
+| ------- | ------- |
+| Dee     | Elvis   |
+| Khaleb  | Darren  |
+| Sione   | Sean    |
+| Saimone | Nav     |
+
+| Week 5  |         |
+| ------- | ------- |
+| Dee     | Nav     |
+| Khaleb  | Saimone |
+| Sione   | Darren  |
+| Sean    | Elvis   |
+
+| Week 6  |         |    
+| ------- | ------- |
+| Dee     | Sean    |
+| Khaleb  | Darren  |
+| Sione   | Elvis   |
+| Saimone | Nav     |
