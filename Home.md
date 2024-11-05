@@ -4,7 +4,7 @@ This is a wiki for cohort-1, it contains information you may need to help you na
 
 Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 
-Please bare with us as more information will be added in time
+❗️❗️❗️ Please bare with us as more information will be added in time ❗️❗️❗️
 
 ## Pairing Schedule
 
