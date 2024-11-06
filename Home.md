@@ -8,8 +8,8 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 
 ## Pairing Schedule
 
-| Week 1  |         | | Week 2 |        |
-| ------- | ------- | | ------ | ------ |
+| Week 1  |         |
+| ------- | ------- |
 | Dee     | Khaleb  |
 | Sione   | Nav     |
 | Saimone | Sean    |
