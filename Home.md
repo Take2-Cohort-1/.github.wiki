@@ -49,3 +49,6 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 | Khaleb  | Darren  |
 | Sione   | Elvis   |
 | Saimone | Nav     |
+
+## Cleaning Schedule
+
