@@ -60,6 +60,7 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
   <summary>Cleaning Roster</summary>
 
   |      |   Tuesday   |  Wednesday  |  Thursday   |
+  | ---- | ----------- | ----------- | ----------- |
   | Week | Dee         | Elvis       |    Alex     |
   |   1  | Darren      | Sean        |   Martha    |
   | Week | Khaleb      | Nav         |    Staff    |
