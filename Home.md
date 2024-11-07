@@ -9,7 +9,7 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 ## Pairing Schedule
 
 <details>
-  <summary>Pairing Schedule & Responsibilities</summary>
+  <summary>Pairing Schedule</summary>
 
   | Week 1  |         |
   | ------- | ------- |
@@ -57,7 +57,7 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 ## Cleaning Schedule
 
 <details>
-  <summary>Cleaning Roster</summary>
+  <summary>Cleaning Roster & Responsibilities</summary>
 
   |      |   Tuesday   |  Wednesday  |  Thursday   |
   | ---- | ----------- | ----------- | ----------- |
