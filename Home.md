@@ -59,10 +59,10 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 <details>
   <summary>Cleaning Roster</summary>
 
-  |      |   Tuesday   |  Wednesday  |  Thursday   |    |      |   Tuesday   |  Wednesday  |  Thursday   |
-  | ---- | ----------- | ----------- | ----------- |    | ---- | ----------- | ----------- | ----------- |
-  | Week | Dee         | Elvis       |    Alex     |    | Week | Khaleb      | Nav         |    Staff    |
-  |   1  | Darren      | Sean        |   Martha    |    |   2  | Sione       | Saimone     |   Martha    |
+  |      |   Tuesday   |  Wednesday  |  Thursday   |
+  | ---- | ----------- | ----------- | ----------- |
+  | Week | Dee         | Elvis       |    Alex     |
+  |   1  | Darren      | Sean        |   Martha    |
 
   |      |   Tuesday   |  Wednesday  |  Thursday   |
   | ---- | ----------- | ----------- | ----------- |
@@ -79,4 +79,12 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
   | Week | Khaleb      | Nav         |    Staff    |
   |   4  | Sione       | Saimone     |   Martha    |
 
+## Responsibilities:
+- Unload the dishwasher and make sure the dishes are done before and after class
+- Load the dishwasher and turn it on at the end of the day
+- Make sure the sofas and chairs at the front of the classroom are tidy and in the right place at the end of the day
+- Keep the kitchen benches tidy and mess-free
+- Vaccum the classroom and kitchen floor is messy
+- Take down any cardboard recycling to the cardboard bin
+- Take the rubbish bins from the back and put them on the curb on Wednesday, and bring them back in on Thursday
 </details>
