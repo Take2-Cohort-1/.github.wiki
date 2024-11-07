@@ -59,10 +59,10 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 <details>
   <summary>Cleaning Roster</summary>
 
-  |      |   Tuesday   |  Wednesday  |  Thursday   |
-  | ---- | ----------- | ----------- | ----------- |
-  | Week | Dee         | Elvis       |    Alex     |
-  |   1  | Darren      | Sean        |   Martha    |
+  |      |   Tuesday   |  Wednesday  |  Thursday   |    |      |   Tuesday   |  Wednesday  |  Thursday   |
+  | ---- | ----------- | ----------- | ----------- |    | ---- | ----------- | ----------- | ----------- |
+  | Week | Dee         | Elvis       |    Alex     |    | Week | Khaleb      | Nav         |    Staff    |
+  |   1  | Darren      | Sean        |   Martha    |    |   2  | Sione       | Saimone     |   Martha    |
 
   |      |   Tuesday   |  Wednesday  |  Thursday   |
   | ---- | ----------- | ----------- | ----------- |
