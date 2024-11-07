@@ -64,6 +64,7 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
   | Week | Dee         | Elvis       |    Alex     |
   |   1  | Darren      | Sean        |   Martha    |
 
+  | ---- | ----------- | ----------- | ----------- |
   | Week | Khaleb      | Nav         |    Staff    |
   |   2  | Sione       | Saimone     |   Martha    |
 
