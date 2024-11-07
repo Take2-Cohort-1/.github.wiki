@@ -9,7 +9,7 @@ Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
 ## Pairing Schedule
 
 <details>
-  <summary>Pairing Schedule</summary>
+  <summary>Pairing Schedule & Responsibilities</summary>
 
   | Week 1  |         |
   | ------- | ------- |
