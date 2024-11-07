@@ -2,7 +2,7 @@
 
 This is a wiki for cohort-1, it contains information you may need to help you navigate your time on the Take2 programme.
 
-Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉
+<!-- Use **Pages** or **Sidebar** to navigate this wiki 👉 👉 👉 -->
 
 ❗️❗️❗️ Please bare with us as more information will be added in time ❗️❗️❗️
 
